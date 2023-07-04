@@ -2,7 +2,7 @@
 
 # Overview
 
-Outside of the conventional [trigger](Trigger-Your-Workflows.md), there are several other ways to use SmartBlocks!
+Outside of the conventional [trigger](Trigger-Your-Workflows), there are several other ways to use SmartBlocks!
 
 # Daily Workflow
 
@@ -34,7 +34,7 @@ You can insert a button into a block so the button will run a SmartBlock workflo
   3. **Workflow Name** - the name of your workflow you want the button to run. The Workflow Name must match identically the name of the workflow in your graph
 - You could add a fourth parameter (separated by a `:`). Each variable is delimited by a comma (`,`), with an equal sign (`=`) delimiting the variable name from the value.
   - **Example**: `{{caption:SmartBlock:workflow name:name=value,secondName=otherValue}}`
-  - These variables are retrievable from the [GET command](<((jkx27Al6y))>).
+  - These variables are retrievable from the [GET command](Command-Reference#get).
 
 The caption of the button is also available in the SmartBlock workflow under the variable `ButtonContent`.
 
