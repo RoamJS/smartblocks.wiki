@@ -67,7 +67,7 @@ For workflows that use `IF`, `THEN`, `ELSE`, and `IFTRUE`, commands, they could 
 
 For workflows that use the various JavaScript commands (`JAVASCRIPT`, `J`, `JAVASCRIPTASYNC`, `JA`, `ONBLOCKEXIT`), there are various strategies one could turn to, depending on the workflow in question.
 
-The first step is to review [the SmartBlocks Command Reference](Command-Reference.md). In several cases, you may be writing code replicating features that are already available as a command. For example, this workflow:
+The first step is to review [the SmartBlocks Command Reference](Command-Reference). In several cases, you may be writing code replicating features that are already available as a command. For example, this workflow:
 
 ```plain text
 <%SET:pageName,Quotes%><%NOBLOCKOUTPUT%>

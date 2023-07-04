@@ -37,6 +37,6 @@ Description
 
 ## Helper Workflow
 
-SmartBlocks includes a pre-defined workflow named **Workflow Starter**. It helps you start a new workflow quickly by inserting a template as a starting point. Visit [this section](<((vUH7uQd0d))>) for a list of all the other pre-defined workflows.
+SmartBlocks includes a pre-defined workflow named **Workflow Starter**. It helps you start a new workflow quickly by inserting a template as a starting point. Visit [this section](Using-Pre-Defined-Workflows) for a list of all the other pre-defined workflows.
 
 ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Froamjs%2FKggJXdbLCH.png?alt=media&token=5fc7ca81-5fb2-44b0-8d69-d35572abcfee)
